@@ -1,0 +1,34 @@
+# Entorno virtual y variables de entorno
+venv/
+.venv/
+.env
+
+# Archivos de base de datos local
+*.sqlite3
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de logs
+*.log
+
+# Configuración de VS Code
+.vscode/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de migraciones (opcional si las generas automáticamente)
+# */migrations/
+
+# Archivos de prueba y caché de pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Archivos temporales
+*.tmp3
